@@ -1,0 +1,158 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Leanne Graham",
+      "email": "leanne@example.com",
+      "address": {
+        "city": "Gwenborough",
+        "zipcode": "92998-3874",
+        "geo": {
+          "lat": "-37.3159",
+          "lng": "81.1496"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Ervin Howell",
+      "email": "ervin@example.com",
+      "address": {
+        "city": "Wisokyburgh",
+        "zipcode": "90566-7771",
+        "geo": {
+          "lat": "-43.9509",
+          "lng": "-34.4618"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Clementine Bauch",
+      "email": "clementine@example.com",
+      "address": {
+        "city": "South Elvis",
+        "zipcode": "53919-4257",
+        "geo": {
+          "lat": "29.4572",
+          "lng": "-164.2990"
+        }
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "user": {
+        "id": 1,
+        "name": "Leanne Graham"
+      },
+      "title": "Getting started with local mock APIs",
+      "body": "A short guide to prototyping frontends without a real backend.",
+      "tags": ["rust", "rest", "mock"],
+      "meta": {
+        "published": true,
+        "views": 120
+      }
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "user": {
+        "id": 1,
+        "name": "Leanne Graham"
+      },
+      "title": "Designing predictable REST endpoints",
+      "body": "Keep routes and responses consistent across environments.",
+      "tags": ["api", "design"],
+      "meta": {
+        "published": true,
+        "views": 84
+      }
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "user": {
+        "id": 2,
+        "name": "Ervin Howell"
+      },
+      "title": "Testing pagination and sorting",
+      "body": "Validate filters, ordering, and pagination together.",
+      "tags": ["testing", "pagination"],
+      "meta": {
+        "published": false,
+        "views": 12
+      }
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "user": {
+        "id": 2,
+        "name": "Ervin Howell"
+      },
+      "title": "Handling nested resources",
+      "body": "Use foreign keys to model simple one-to-many relationships.",
+      "tags": ["relations", "rest"],
+      "meta": {
+        "published": true,
+        "views": 57
+      }
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "user": {
+        "id": 3,
+        "name": "Clementine Bauch"
+      },
+      "title": "Serving static assets alongside an API",
+      "body": "Combine local static files with mock JSON endpoints.",
+      "tags": ["static", "frontend"],
+      "meta": {
+        "published": true,
+        "views": 33
+      }
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "postId": 1,
+      "author": {
+        "name": "Ada",
+        "email": "ada@example.com"
+      },
+      "body": "This made the setup much clearer."
+    },
+    {
+      "id": "comment-2",
+      "postId": 1,
+      "author": {
+        "name": "Grace",
+        "email": "grace@example.com"
+      },
+      "body": "Great starting point for local development."
+    },
+    {
+      "id": "comment-3",
+      "postId": 2,
+      "author": {
+        "name": "Linus",
+        "email": "linus@example.com"
+      },
+      "body": "Predictable responses are very useful for tests."
+    },
+    {
+      "id": "comment-4",
+      "postId": 4,
+      "author": {
+        "name": "Margaret",
+        "email": "margaret@example.com"
+      },
+      "body": "The relationship example is easy to follow."
+    }
+  ]
+}
